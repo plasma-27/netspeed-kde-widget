@@ -1,0 +1,22 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "NetSpeed Widget",
+                "Email": ""
+            }
+        ],
+        "Category": "System Information",
+        "Description": "Display network upload and download speed",
+        "Icon": "network-wired",
+        "Id": "com.github.netspeed",
+        "License": "GPL-2.0+",
+        "Name": "Network Speed Monitor",
+        "ServiceTypes": [
+            "Plasma/Applet"
+        ],
+        "Version": "1.0",
+        "Website": ""
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
